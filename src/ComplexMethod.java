@@ -19,6 +19,9 @@ public class ComplexMethod {
         if (i == 6) {
             return "Six";
         }
+        if (i == 7) {
+            return "Seven";
+        }
         if (i > 6) {
             throw new NotImplementedException();
         }
